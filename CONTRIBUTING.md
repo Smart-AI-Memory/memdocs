@@ -10,6 +10,8 @@ This project adheres to the [Contributor Covenant Code of Conduct](CODE_OF_CONDU
 
 ### Development Setup
 
+Use the CPython 3.12 patch in `.python-version` for development. From the repository root, `uv` selects the pinned interpreter.
+
 1. **Fork and clone the repository**:
    ```bash
    git clone https://github.com/YOUR_USERNAME/memdocs.git
@@ -18,7 +20,7 @@ This project adheres to the [Contributor Covenant Code of Conduct](CODE_OF_CONDU
 
 2. **Create a virtual environment**:
    ```bash
-   python -m venv .venv
+   uv venv --seed .venv
    source .venv/bin/activate  # On Windows: .venv\Scripts\activate
    ```
 
